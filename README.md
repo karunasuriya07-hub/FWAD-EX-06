@@ -29,7 +29,7 @@ Publish the website in Localhost.
 
 # PROGRAM :
 index.html
-'''
+
 {% load static %}
 <!DOCTYPE html>
 <html lang="en">
@@ -77,9 +77,9 @@ index.html
     <script src="{% static 'script.js' %}"></script>
 </body>
 </html>
-'''
+
 style.css
-'''
+
 * {
     margin: 0;
     padding: 0;
@@ -160,9 +160,9 @@ button.equal {
 button:active {
     transform: scale(0.95);
 }
-'''
+
 script.js
-'''
+
 const display = document.getElementById("display");
 
 let firstNumber = "";
@@ -268,7 +268,7 @@ document.querySelector('[data-action="clear"]')
 
 document.querySelector('[data-action="delete"]')
     .addEventListener("click", deleteLast);
-'''
+
 # OUTPUT:
 
 # RESULT:
