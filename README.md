@@ -270,6 +270,7 @@ document.querySelector('[data-action="delete"]')
     .addEventListener("click", deleteLast);
 
 # OUTPUT:
-
+![alt text](<fwad exp-6 diagram-1.png>)
+![alt text](<fwad exp-6 diagram-2.png>)
 # RESULT:
 The program for designing a standard calculator using HTML, CSS, and JavaScript is executed successfully.
